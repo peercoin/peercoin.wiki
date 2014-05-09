@@ -6,8 +6,6 @@
 * [Ecoining Peercoin Pool](http://peercoin.ecoining.com/)
 * [vPool](http://ppc.vpool.us/) *(2014-01-21 : 0 miners for past 2 months)*
 * [Hynodeva Pool](https://hynodeva.com/) by hynodeva *(Supposed to be back 2013-12-07)*
-* [Crypthash Pool](https://www.crypthash.fr/ppcoin/) _(Vardiff, MPOS/Stratum-mining, Prop retribution, 1% fee/0% donation)_
-
 
 ### Exchanges and Converters
 
