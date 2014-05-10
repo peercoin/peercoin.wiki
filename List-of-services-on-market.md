@@ -12,6 +12,7 @@
 * [BTC-e Exchange (USD/EUR/RUR)](https://btc-e.com/exchange/ppc_btc)
 * Vircurex [USD](https://vircurex.com/welcome/index?base=usd&alt=ppc) [EUR](https://vircurex.com/welcome/index?base=eur&alt=ppc) [BTC](https://vircurex.com/welcome/index?base=btc&alt=ppc) [XPM](https://vircurex.com/welcome/index?base=ppc&alt=xpm)
 * Crypto-Trade (USD/EUR) [BTC](https://www.crypto-trade.com/trade/ppc_btc) [XPM](https://www.crypto-trade.com/trade/xpm_ppc) by neotrix
+* [Coinnext](https://coinnext.com)
 * [Cryptsy](https://www.cryptsy.com/markets/view/28)
 * [Bter Exchange (CNY)](https://bter.com/trade/ppc_btc)
 * [Vault of Satoshi](https://www.vaultofsatoshi.com/) - A new US/Canadian exchange
