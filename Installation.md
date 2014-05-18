@@ -30,7 +30,7 @@ Source: http://www.ppcointalk.org/index.php?topic=6.0
 * Run `ppcoin-qt` from the Start menu or the installation directory
 
 #### Daemon
-* Create `[[ppcoin.conf|Installation#sample-ppcoin-configuration]]` in `%APPDATA%\PPCoin`
+* Create `ppcoin.conf` in `%APPDATA%\PPCoin` -- [[Sample ppcoin.conf|Installation#sample-ppcoin-configuration]]
 * Run `daemon\ppcoind`
 
 Your wallet is located in `C:\Users\<username>\AppData` *(hidden folder)*. Open the folder with `Start menu -> Run...` (or press `Winkey-R`), type `%APPDATA%\PPCoin` into the field, and press `Enter`.
@@ -42,7 +42,7 @@ Your wallet is located in `C:\Users\<username>\AppData` *(hidden folder)*. Open 
 
 #### Daemon
 * Unzip `ppcoind.zip`
-* Create `[[ppcoin.conf|Installation#sample-ppcoin-configuration]]` in `~/Library/Application Support/PPCoin`
+* Create `ppcoin.conf` in `~/Library/Application Support/PPCoin` -- [[Sample ppcoin.conf|Installation#sample-ppcoin-configuration]]
 * Run `ppcoind`
 
 Your wallet is located in `~/Library/Application Support/PPCoin`. 
@@ -53,7 +53,7 @@ To open the folder, press `Command-Shift-G` in Finder, insert the path, and pres
 * Run `bin/32/ppcoin-qt` *(requires libqt4-gui)*
 
 #### Daemon
-* Create `[[ppcoin.conf|Installation#sample-ppcoin-configuration]]` in `~/.ppcoin`
+* Create `ppcoin.conf` in `~/.ppcoin` -- [[Sample ppcoin.conf|Installation#sample-ppcoin-configuration]]
 * Run `bin/32/ppcoind`
 
 Your wallet is located in `~/.ppcoin`.
@@ -63,7 +63,7 @@ Your wallet is located in `~/.ppcoin`.
 ## Configuration
 *Note: Optional if you only use PPCoin-Qt.*
 
-Create `[[ppcoin.conf|Installation#sample-ppcoin-configuration]]` in the wallet directory.
+Create `ppcoin.conf` in the wallet directory -- [[Sample ppcoin.conf|Installation#sample-ppcoin-configuration]]
 
 ### Enable RPC query capabilities with PPCoin-Qt
 Change or add `server=1` to `ppcoin.conf`.
