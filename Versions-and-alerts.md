@@ -9,10 +9,11 @@
 * [0.2.0](https://bitcointalk.org/index.php?topic=105173.0;all)
 * [Pre-release](https://bitcointalk.org/index.php?topic=99735.0;all)
 
+Version 0.3.0 was deprecated as of May 5, 2014
 Versions 0.2.0 - 0.2.2 were deprecated as of March 20, 2013  
 Version 0.1 was deprecated as of September 10, 2012.
 
-* [Mac OSX Builds (maintained by Jeff Larkin)](https://bitcointalk.org/index.php?topic=194692.0)
+* [Mac OSX Builds (Maintained by Ben)](http://www.peercointalk.org/index.php?topic=2766.0)
 
 ### Alerts History
 
