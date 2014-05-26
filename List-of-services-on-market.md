@@ -29,7 +29,7 @@
 
 ### Explorers, Charts, Rankings and Tickers
 
-* [PPC Block Explorer](http://ppc.cryptocoinexplorer.com/) by Robert VanHazinga (dreamwatcher)
+* [Block Reader Peercoin Index](http://ppc.blockr.io/)
 * [PPCoin Block Chain Viewer](http://blockexplorer.ppcointalk.org/) by FuzzyBear
 * [PPCoin Hashrate,Difficulty, & Price Charts] (http://bitinfocharts.com/comparison/hashrate-ppc.html)
 * [Cryptocoin Charts](http://www.cryptocoincharts.info/) by Christian Eisenberg (xchrix)
@@ -43,6 +43,7 @@
 * [Tiny PPC Ticker](https://chrome.google.com/webstore/detail/tiny-ppcbtc-ticker/nknlbflgcifnoipobbndhhjilbailplh) by Mahn - for Chrome
 * [PPCoin Ticker](https://addons.mozilla.org/en-US/firefox/addon/ppcoin-ticker/) by asmartgoat - for Firefox
 * [CCTicker](https://itunes.apple.com/us/app/ccticker/id636162322) by Simon De Schutter (SimonDS) - for iPhone
+* [PPC Block Explorer (end of support)](http://ppc.cryptocoinexplorer.com/) by Robert VanHazinga (dreamwatcher)
 
 ### Faucets (Free Peercoins)
 
