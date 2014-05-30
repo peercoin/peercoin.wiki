@@ -22,7 +22,7 @@ SHA-256 `ca9d89439a915ff222d4792617aa34f6be5c62a2b36dfaf2a3298c5cf70cee2a`
 ## Installation instructions
 ### Windows
 * Install `ppcoin-0.4.0-win32-setup.exe` ([guide](http://cryptocurrencynews.wordpress.com/2013/04/19/getting-started-with-ppcoin/))
-* Default installation directory is `C:\Program Files\PPCoin`
+* Default installation directory is `C:\Program Files (x86)\PPCoin`
 * Run `ppcoin-qt` from the Start menu or the installation directory
 
 #### Daemon
