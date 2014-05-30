@@ -6,26 +6,22 @@ If you use Linux you can run this command to verify the hash of the executables:
 Then compare to the hash value in the gitian.sigs assert file.
 
 ## Downloads
-### Windows & Linux
 You can download the latest version from [Sourceforge](https://sourceforge.net/projects/ppcoin/files/).
 
 **Semi-direct links:**  
-[Windows v0.3.0](http://sourceforge.net/projects/ppcoin/files/0.3.0/ppcoin-0.3.0-win32-setup.exe/download)  
-[Linux v0.3.0](http://sourceforge.net/projects/ppcoin/files/0.3.0/ppcoin-0.3.0-linux.tar.gz/download)
-
+### Windows 
+[Windows v0.4.0](http://downloads.sourceforge.net/project/ppcoin/0.4.0/ppcoin-0.4.0-win32-setup.exe)  
+SHA-256 (ppcoin-0.4.0-win32-setup.exe) = `27bf05e1e36e2a8c82901b89fdfc227291b1bdace89e42685bf0b3d0fee7c738`
+### Linux
+[Linux v0.4.0](http://downloads.sourceforge.net/project/ppcoin/0.4.0/ppcoin-0.4.0-linux.tar.gz)
+SHA-256 (ppcoin-0.4.0-linux.tar.gz) = `561076e8d4e82085d577eb717b9f8b52571556fea2b8181fa8eb6039218d3f06`
 ### OS X
-[PPcoin-Qt.dmg](https://mega.co.nz/#!gQwxGTJC!B6D6f1RWbFRBTp-4U0KYYAmAfzEz-myKVzyIPEppHfk) (10.9 MB) _v0.3.0_  
-MD5 (PPcoin-Qt.dmg) = `295a2a0f6d1dc845bc9dbd029c48e0d0`
-
-#### Daemon
-[ppcoind.zip](https://mega.co.nz/#!FIxTlSgR!DsFrWTqrQNA1NRIOwqbTT3ngTTEiLlDdeT5_zoDui-A) (2.0 MB) _v0.3.0_  
-MD5 (ppcoind.zip) = `a886c561352abbb273982e93c8df0356`
-
-Source: http://www.ppcointalk.org/index.php?topic=6.0
+[PPcoin-Qt.dmg](https://dl.dropboxusercontent.com/u/4111133/Peercoin/Distributions/PeercoinReference/PPCoin-Qt-v0_4_0.dmg) (10.9 MB) _v0.4.0_  
+SHA-256 (PPcoin-Qt.dmg) = `ca9d89439a915ff222d4792617aa34f6be5c62a2b36dfaf2a3298c5cf70cee2a`
 
 ## Installation instructions
 ### Windows
-* Install `ppcoin-0.3.0-win32-setup.exe` ([guide](http://cryptocurrencynews.wordpress.com/2013/04/19/getting-started-with-ppcoin/))
+* Install `ppcoin-0.4.0-win32-setup.exe` ([guide](http://cryptocurrencynews.wordpress.com/2013/04/19/getting-started-with-ppcoin/))
 * Default installation directory is `C:\Program Files\PPCoin`
 * Run `ppcoin-qt` from the Start menu or the installation directory
 
@@ -49,7 +45,7 @@ Your wallet is located in `~/Library/Application Support/PPCoin`.
 To open the folder, press `Command-Shift-G` in Finder, insert the path, and press `Enter`.
 
 ### Linux
-* Unpack `ppcoin-0.3.0-linux.tar.gz`
+* Unpack `ppcoin-0.4.0-linux.tar.gz`
 * Run `bin/32/ppcoin-qt` *(requires libqt4-gui)*
 
 #### Daemon
