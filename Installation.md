@@ -13,7 +13,8 @@ You can download the latest version from [Sourceforge](https://sourceforge.net/p
 [Windows v0.4.0](http://downloads.sourceforge.net/project/ppcoin/0.4.0/ppcoin-0.4.0-win32-setup.exe)  
 SHA-256 `27bf05e1e36e2a8c82901b89fdfc227291b1bdace89e42685bf0b3d0fee7c738`
 ### Linux
-[Linux v0.4.0](http://downloads.sourceforge.net/project/ppcoin/0.4.0/ppcoin-0.4.0-linux.tar.gz)  SHA-256 `561076e8d4e82085d577eb717b9f8b52571556fea2b8181fa8eb6039218d3f06`
+[Linux v0.4.0](http://downloads.sourceforge.net/project/ppcoin/0.4.0/ppcoin-0.4.0-linux.tar.gz) (10.9 MB) _v0.4.0_  
+SHA-256 `561076e8d4e82085d577eb717b9f8b52571556fea2b8181fa8eb6039218d3f06`
 ### OS X
 [PPcoin-Qt.dmg](https://dl.dropboxusercontent.com/u/4111133/Peercoin/Distributions/PeercoinReference/PPCoin-Qt-v0_4_0.dmg) (10.9 MB) _v0.4.0_  
 SHA-256 `ca9d89439a915ff222d4792617aa34f6be5c62a2b36dfaf2a3298c5cf70cee2a`
