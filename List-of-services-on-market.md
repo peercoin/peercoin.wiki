@@ -47,6 +47,7 @@
 
 ### Faucets (Free Peercoins)
 
+* [Peercoin Faucet](http://peercoinfaucet.com/) by sigmike
 * [Faucet](https://bitcointalk.org/index.php?topic=124369.0;all) by lightlord
 
 ### Forums
