@@ -53,7 +53,7 @@
 
 * [PeercoinTalk](http://www.peercointalk.org/) by FuzzyBear - Official Peercoin Forum
 * [BitcoinTalk Altcoin Subforum](https://bitcointalk.org/index.php?board=67.0)
-* [Reddit /r/PPCoin](http://www.reddit.com/r/ppcoin)
+* [Reddit /r/peercoin](http://www.reddit.com/r/peercoin)
 * [CryptoCoinTalk PPCoin Subforum](https://cryptocointalk.com/forum/63-ppcoin-ppc/)
 
 
