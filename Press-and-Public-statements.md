@@ -3,6 +3,7 @@
 * 27-FEB-2013 - In Response to John Vandivier's Commentary on Altcoins (https://bitcointalk.org/index.php?topic=101820.msg1565108#msg1565108)
 
 ### Press Mentions
+* [19-JUL-2014 - CoinReport - A Little Altcoin Sanity: Peercoin](https://coinreport.net/little-altcoin-sanity-peercoin/)
 * [19-JAN-2014 - CoinTrader - Could Peercoin and “Proof-of-Stake” Turn Bitcoin Into The Myspace of Cryptocurrency?](http://cointrader.org/peercoin-proof-of-stake-and-bitcoin/)
 * [29-NOV-2013 - HITC - Nine bitcoin alternatives for future currency investments](http://hereisthecity.com/en-gb/2013/11/29/nine-bitcoin-alternatives-for-future-currency-investments/)
 * [29-NOV-2013 - VICE Motherboard - Beyond Bitcoin: A Guide to the Most Promising Cryptocurrencies](http://motherboard.vice.com/blog/beyond-bitcoin-a-guide-to-the-most-promising-cryptocurrencies)
