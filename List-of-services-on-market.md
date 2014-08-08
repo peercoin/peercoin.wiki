@@ -22,6 +22,10 @@
 * [Cryptocurrency Trading Path Finder](http://ctpathfinder.com/) by Cetoc
 * [eCUREX GmbH](https://www.ecurex.com) The first legally operating crypto-currency exchange in Switzerland
 
+### Donation Services
+
+* [PeercoinLink](http://peercoin.link) - Donate to nonprofits with Peercoin.
+
 ### Other Wallet and Financial Services
 
 * [Reddit Cointip Bot for BitcoinTalk](https://bitcointalk.org/index.php?topic=201018.0) by cadmium
