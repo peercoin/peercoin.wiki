@@ -5,8 +5,10 @@
 * [Coinotron PPC Pool](http://coinotron.com/) by coinotron
 * [Ecoining Peercoin Pool](http://peercoin.ecoining.com/)
 * [Give Me COINS PPC Pool](http://give-me-coins.com/) by GMC Team
+* [Multipool](https://www.multipool.us) Stratum Port 3335
 * [vPool](http://ppc.vpool.us/) *(2014-01-21 : 0 miners for past 2 months)*
 * [Hynodeva Pool](https://hynodeva.com/) by hynodeva *(Supposed to be back 2013-12-07)*
+
 
 ### Exchanges and Converters
 
