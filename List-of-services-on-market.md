@@ -67,10 +67,6 @@
 
 ### Shops, Retail Products and Services
 
-Gambling
-
-* [SatoshiRoulette](http://satoshiroulette.com/jackpot-dice.php?mode=PPC) by SRoulette - Recreational gambling
-
 Physical Goods and Games(including steam codes)
 
 * [Direct Voltage](http://DirectVoltage.com) - Solar power generators and alternative energy equipment
@@ -130,3 +126,4 @@ Payment Processors
 * [AnonBox - Anonymous](http://www.anonbox.tk/) *(2013-12-22: down)*
 * [Primeoptic.net - Web proxy service](http://proxy.primeoptic.net/) *(2013-12-22: down?)*
 * [TheSeven's PPC Pool](http://theseven.bounceme.net/~theseven/pool/) by TheSeven *(2014-01-18: Pool shutdown)*
+* [SatoshiRoulette](http://satoshiroulette.com/jackpot-dice.php?mode=PPC) by SRoulette - *2015-10-29: Site is up but chat is broken, no date stamps anywhere on the site so not sure how long it's been "frozen" and gambling is broken although addresses are still accepting coins. At this point it looks like a scam (players are still attempting to gamble) so the site shouldn't be endorsed.*
