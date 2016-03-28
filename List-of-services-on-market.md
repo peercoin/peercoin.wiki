@@ -6,7 +6,7 @@
 * [Ecoining Peercoin Pool](http://peercoin.ecoining.com/)
 * [Give Me COINS PPC Pool](http://give-me-coins.com/) by GMC Team
 * [Multipool](https://www.multipool.us) Stratum Port 3335
-* [BeePoolNY](https://www.beepoolny.com/) stratum PPLNS VARDIFF pool
+* [BeePoolNY](https://www.beepoolny.com/) stratum PPLNS VARDIFF PPC pool
 * [vPool](http://ppc.vpool.us/) *(2014-01-21 : 0 miners for past 2 months)*
 * [Hynodeva Pool](https://hynodeva.com/) by hynodeva *(Supposed to be back 2013-12-07)*
 
