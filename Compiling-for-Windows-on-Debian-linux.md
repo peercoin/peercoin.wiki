@@ -3,7 +3,7 @@ This guide is for v0.5 and v0.6 branch.
 
 ### Install all the dependencies
 
-> sudo apt-get install sudo apt-get install p7zip-full autoconf automake autopoint bash bison bzip2 cmake flex gettext git g++ gperf intltool libffi-dev libtool libltdl-dev libssl-dev libxml-parser-perl make openssl patch perl pkg-config python ruby scons sed unzip wget xz-utils g++-multilib libc6-dev-i386
+> sudo apt install p7zip-full autoconf automake autopoint bash bison bzip2 cmake flex gettext git g++ gperf intltool libffi-dev libtool libltdl-dev libssl-dev libxml-parser-perl make openssl patch perl pkg-config python ruby scons sed unzip wget xz-utils g++-multilib libc6-dev-i386
 
 ### Install MXE
 
@@ -112,6 +112,7 @@ i686-w64-mingw32.static-qmake-qt5 \
 
 make -f Makefile.Release
 ```
+> > chmod ugo+x compile.sh
 
 Compile by executing:
 
