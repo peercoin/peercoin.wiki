@@ -19,6 +19,7 @@ It is best to clone MXE to `/opt`
 
 #### Compile boost:
 > cd /opt/mxe
+
 > make MXE_TARGETS="i686-w64-mingw32.static" boost
 
 #### Compile QT5:
