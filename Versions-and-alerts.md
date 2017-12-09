@@ -23,9 +23,9 @@ ID minVer maxVer Priority Description
 1  60001  60001  2500  Upgrade to v0.2.0 required before network protocol switch on September 10, 2012  
 2  60002  60002   900  Upgrade to v0.3.0 required before protocol switch on March 20, 2013  
 3  60003  60003   900  Upgrade to v0.4.0 required by May 4, 2014. See peercointalk.org announcement.  
-4  60005  60005  2500  Upgrade to v0.5.2 required. Blockchain re-download required after March 13. 
-5  60004  60004   900  Upgrade to v0.5.3 or compatible required before April 25, see peercointalk.org 
-6  60004  60006  2500  Support ended for v0.5, upgrade to v0.6 required. 
+4  60005  60005  2500  Upgrade to v0.5.2 required. Blockchain re-download required after March 13.  
+5  60004  60004   900  Upgrade to v0.5.3 or compatible required before April 25, see peercointalk.org  
+6  60004  60006  2500  Support ended for v0.5, upgrade to v0.6 required.  
 
 ### Disclosures
 * [Stake Generation Vulnerability in v0.2 - Resolved in v0.3](https://bitcointalk.org/index.php?topic=131940.0)
