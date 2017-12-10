@@ -26,6 +26,7 @@ ID minVer maxVer Priority Description
 4  60005  60005  2500  Upgrade to v0.5.2 required. Blockchain re-download required after March 13.  
 5  60004  60004   900  Upgrade to v0.5.3 or compatible required before April 25, see peercointalk.org  
 6  60004  60006  2500  Support ended for v0.5, upgrade to v0.6 required.  
+7  60004  60006   900  v0.5 support has ended on December 10, 2017. Upgrade to v0.6 is strongly recommended.  
 
 ### Disclosures
 * [Stake Generation Vulnerability in v0.2 - Resolved in v0.3](https://bitcointalk.org/index.php?topic=131940.0)
