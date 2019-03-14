@@ -28,7 +28,7 @@ ID minVer maxVer Priority Description
 6  60004  60006  2500  Support ended for v0.5, upgrade to v0.6 required.  
 7  60004  60006   900  v0.5 support has ended on December 10, 2017. Upgrade to v0.6 is strongly recommended.  
 8  70001  70001   900  v0.6 support has ended on March 12, 2019. Upgrade to v0.7 is required  
-9  60000  70001  2500  Upgrade to v0.7 now! v0.6 is on the wrong fork and no longer supported!  
+9  60000  70001  2500  Upgrade to v0.7 now! v0.6 is now on the wrong fork and no longer supported!  
 
 ### Disclosures
 * [Stake Generation Vulnerability in v0.2 - Resolved in v0.3](https://bitcointalk.org/index.php?topic=131940.0)
