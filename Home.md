@@ -12,6 +12,4 @@ Welcome to Peercoin wiki!
 
 ### [[History of Cryptocurrency]]
 
-### [[Press and Public Statements]]
-
 ### [Bounty Projects](https://bitcointalk.org/index.php?topic=142295.0;all)
