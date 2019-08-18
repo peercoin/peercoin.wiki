@@ -2,8 +2,6 @@ Welcome to Peercoin wiki!
 
 ***This is old unmaintained wiki.***
 
-### [[Installation]]
-
 ### [[FAQ]]
 
 ### [[Versions and Alerts]]
