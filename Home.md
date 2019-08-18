@@ -11,5 +11,3 @@ Welcome to Peercoin wiki!
 ### [[List of Services on Market]]
 
 ### [[History of Cryptocurrency]]
-
-### [Bounty Projects](https://bitcointalk.org/index.php?topic=142295.0;all)
