@@ -18,17 +18,18 @@ Version 0.1 was deprecated as of September 10, 2012.
 * [Mac OSX Builds (Maintained by Ben)](http://www.peercointalk.org/index.php?topic=2766.0)
 
 ### Alerts History
-
-ID minVer maxVer Priority Description  
-1  60001  60001  2500  Upgrade to v0.2.0 required before network protocol switch on September 10, 2012  
-2  60002  60002   900  Upgrade to v0.3.0 required before protocol switch on March 20, 2013  
-3  60003  60003   900  Upgrade to v0.4.0 required by May 4, 2014. See peercointalk.org announcement.  
-4  60005  60005  2500  Upgrade to v0.5.2 required. Blockchain re-download required after March 13.  
-5  60004  60004   900  Upgrade to v0.5.3 or compatible required before April 25, see peercointalk.org  
-6  60004  60006  2500  Support ended for v0.5, upgrade to v0.6 required.  
-7  60004  60006   900  v0.5 support has ended on December 10, 2017. Upgrade to v0.6 is strongly recommended.  
-8  70001  70001   900  v0.6 support has ended on March 12, 2019. Upgrade to v0.7 is required  
-9  60000  70001  2500  Upgrade to v0.7 now! v0.6 is now on the wrong fork and no longer supported!  
+| ID  |  minVer | maxVer  |  Priority | Description  |
+|---|---|---|---|---|
+|1|60001|60001|2500|Upgrade to v0.2.0 required before network protocol switch on September 10, 2012|
+|2|60002|60002| 900|Upgrade to v0.3.0 required before protocol switch on March 20, 2013|
+|3|60003|60003| 900|Upgrade to v0.4.0 required by May 4, 2014. See peercointalk.org announcement.|
+|4|60005|60005|2500|Upgrade to v0.5.2 required. Blockchain re-download required after March 13.|
+|5|60004|60004| 900|Upgrade to v0.5.3 or compatible required before April 25, see peercointalk.org|
+|6|60004|60006|2500|Support ended for v0.5, upgrade to v0.6 required.|
+|7|60004|60006| 900|v0.5 support has ended on December 10, 2017. Upgrade to v0.6 is strongly recommended.|
+|8|70001|70001| 900|v0.6 support has ended on March 12, 2019. Upgrade to v0.7 is required|
+|9|60000|70001|2500|Upgrade to v0.7 now! v0.6 is now on the wrong fork and no longer supported!|
+|10|70002|70014|2500|Upgrade to v0.8 now! v0.7 is now on the wrong fork and no longer supported!|
 
 ### Disclosures
 * [Stake Generation Vulnerability in v0.2 - Resolved in v0.3](https://bitcointalk.org/index.php?topic=131940.0)
